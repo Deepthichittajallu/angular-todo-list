@@ -1,59 +1,119 @@
-# TodoApp
+# Angular Todo Manager
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.1.
+A simple and clean **Todo Task Manager** built with Angular.\
+This project demonstrates core Angular concepts such as components,
+two‑way data binding, directives, event handling, and local storage
+persistence.
 
-## Development server
+------------------------------------------------------------------------
 
-To start a local development server, run:
+## Features
 
-```bash
+-   Add new tasks
+-   Mark tasks as completed using checkboxes
+-   Delete individual tasks
+-   Clear all completed tasks
+-   Task statistics (total and completed)
+-   Tasks persist after page refresh using browser localStorage
+-   Clean card-based UI
+
+------------------------------------------------------------------------
+
+## Technologies Used
+
+-   Angular
+-   TypeScript
+-   HTML
+-   CSS
+-   Browser Local Storage
+
+------------------------------------------------------------------------
+
+## Project Structure
+
+    src/
+     ├── app/
+     │    ├── todos/
+     │    │    ├── todos.ts
+     │    │    ├── todos.html
+     │    │    ├── todos.css
+     │
+     │    ├── app.ts
+     │    ├── app.html
+     │    ├── app.css
+
+------------------------------------------------------------------------
+
+## How to Run the Project
+
+### 1. Clone the Repository
+
+``` bash
+git clone https://github.com/your-username/angular-todo-app.git
+```
+
+### 2. Navigate to the Project Folder
+
+``` bash
+cd angular-todo-app
+```
+
+### 3. Install Dependencies
+
+``` bash
+npm install
+```
+
+### 4. Run the Application
+
+``` bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Open your browser and go to:
 
-## Code scaffolding
+    http://localhost:4200
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+------------------------------------------------------------------------
 
-```bash
-ng generate component component-name
-```
+## How the Application Works
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+1.  Users can add tasks using the input field.
+2.  Each task appears in a list with a checkbox and delete button.
+3.  Checking the checkbox marks the task as completed.
+4.  The application tracks:
+    -   Total number of tasks
+    -   Number of completed tasks
+5.  All tasks are stored in the browser's **localStorage**, so they
+    remain even after refreshing the page.
 
-```bash
-ng generate --help
-```
+------------------------------------------------------------------------
 
-## Building
+## Learning Outcomes
 
-To build the project run:
+This project was built to practice:
 
-```bash
-ng build
-```
+-   Angular component architecture
+-   Two-way data binding using `ngModel`
+-   Structural directives like `ngFor`
+-   Event binding
+-   Client-side state persistence using localStorage
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+------------------------------------------------------------------------
 
-## Running unit tests
+## Future Improvements
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+Possible enhancements:
 
-```bash
-ng test
-```
+-   Edit existing tasks
+-   Add task categories or priorities
+-   Add due dates
+-   Connect to a backend API
+-   Add authentication
 
-## Running end-to-end tests
+------------------------------------------------------------------------
 
-For end-to-end (e2e) testing, run:
+## Author
 
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Deepthi Chittajallu\
+B.Tech Computer Science Engineering
