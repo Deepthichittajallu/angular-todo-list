@@ -1,0 +1,48 @@
+<div class="page">
+
+  <div class="header">
+    <h1>Todo Manager</h1>
+    <p>Simple task management app</p>
+  </div>
+
+  <div class="todo-container">
+
+    <div class="input-section">
+      <input [(ngModel)]="task" placeholder="Enter new task">
+      <button (click)="addTask()">Add</button>
+    </div>
+
+    <div class="task-stats">
+      Total: {{todos.length}} |
+      Completed: {{completedCount()}}
+    </div>
+
+    <ul>
+
+      <li *ngFor="let t of todos; let i=index">
+
+        <div class="task-left">
+          <input type="checkbox"
+          [checked]="t.done"
+          (change)="toggleTask(i)">
+          
+          <span [class.completed]="t.done">
+            {{t.text}}
+          </span>
+        </div>
+
+        <button class="delete-btn"
+        (click)="deleteTask(i)">Delete</button>
+
+      </li>
+
+    </ul>
+
+    <button class="clear-btn"
+    (click)="clearCompleted()">
+      Clear Completed Tasks
+    </button>
+
+  </div>
+
+</div>
